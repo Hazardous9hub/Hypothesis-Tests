@@ -144,7 +144,7 @@ flowchart TD
 │   └── Life Stage Spend (One-Way ANOVA across 7 age categories: 51-55 peak spenders)
 │
 └── 🏃 Aerofit Treadmill Profiling
-    └── KP281 ($1,500) vs KP481 ($2,500) vs KP781 ($3,500) customer income ANOVA
+    └── KP281 ($1,500) vs KP481 ($1,750) vs KP781 ($2,500) customer income ANOVA
 ```
 
 ---
